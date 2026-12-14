@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T23:30:01.608+08:00",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-14T23:30:01.205+08:00",
+  "date": "2026-12-14",
   "policy": {
     "targetUpper": 4.25,
     "targetLower": 4,
     "effr": 4.14,
-    "sofr": 4.15,
-    "effrAsOf": "2026-12-10"
+    "sofr": 4.13,
+    "effrAsOf": "2026-12-11"
   },
   "inflation": {
     "corePceIndex": 131.312,
     "corePceYoY": 3.26,
     "corePce3mAnn": 3.63,
     "cpiYoY": 3.73,
-    "breakeven10y": 2.13
+    "breakeven10y": 2.09
   },
   "labor": {
     "unrate": 4,
@@ -21,23 +21,23 @@
     "payrollsLatest": 159209
   },
   "financial": {
-    "dgs10": 4.92,
+    "dgs10": 4.93,
     "dgs2": 4.78,
-    "spread10y2y": 0.15,
-    "real10y": 2.81,
-    "igSpread": 0.97,
-    "hySpread": 3.76,
+    "spread10y2y": 0.14,
+    "real10y": 2.8,
+    "igSpread": 0.99,
+    "hySpread": 3.8,
     "nfci": -0.422,
-    "vix": 26.23
+    "vix": 23.25
   },
   "liquidity": {
     "reserves": 2992295,
-    "rrp": 2.645,
+    "rrp": 0.376,
     "tga": 867519
   },
   "markets": {
-    "sp500": 7046.57,
+    "sp500": 7066.17,
     "dxy": 124.5892,
-    "vix": 26.23
+    "vix": 23.25
   }
 }
