@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-18T23:30:01.146+08:00",
-  "date": "2026-12-18",
+  "collectedAt": "2026-12-22T23:30:01.151+08:00",
+  "date": "2026-12-22",
   "cme": {
-    "tradeDate": "12/17/2026",
+    "tradeDate": "12/21/2026",
     "contractCount": 60,
-    "front": 4.065
+    "front": 4.0675
   },
   "fred": {
     "total": 22,

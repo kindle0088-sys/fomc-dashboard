@@ -1,0 +1,491 @@
+{
+  "source": "CME Group · 30 Day Federal Funds Futures (productId 305)",
+  "endpoint": "https://www.cmegroup.com/CmeWS/mvc/Settlements/Futures/Settlements/305/FUT?tradeDate=12/18/2026",
+  "tradeDate": "12/18/2026",
+  "updateTime": "Friday, 18 Dec 2026 07:00 AM",
+  "fetchedAt": "2026-12-21T23:30:01.200+08:00",
+  "formula": "impliedRate = 100 - settle",
+  "contractCount": 60,
+  "curve": [
+    {
+      "month": "DEC 26",
+      "settle": 95.935,
+      "impliedRate": 4.065,
+      "last": "95.9325",
+      "volume": 7868,
+      "openInterest": 445084
+    },
+    {
+      "month": "JAN 27",
+      "settle": 95.835,
+      "impliedRate": 4.165,
+      "last": "95.8300",
+      "volume": 39228,
+      "openInterest": 607890
+    },
+    {
+      "month": "FEB 27",
+      "settle": 95.65,
+      "impliedRate": 4.35,
+      "last": "95.6500",
+      "volume": 80110,
+      "openInterest": 573626
+    },
+    {
+      "month": "MAR 27",
+      "settle": 95.565,
+      "impliedRate": 4.435,
+      "last": "95.5700",
+      "volume": 14944,
+      "openInterest": 102367
+    },
+    {
+      "month": "APR 27",
+      "settle": 95.465,
+      "impliedRate": 4.535,
+      "last": "95.4700",
+      "volume": 79055,
+      "openInterest": 265684
+    },
+    {
+      "month": "MAY 27",
+      "settle": 95.39,
+      "impliedRate": 4.61,
+      "last": "95.3950",
+      "volume": 17738,
+      "openInterest": 123215
+    },
+    {
+      "month": "JUN 27",
+      "settle": 95.33,
+      "impliedRate": 4.67,
+      "last": "95.3300",
+      "volume": 3435,
+      "openInterest": 32652
+    },
+    {
+      "month": "JUL 27",
+      "settle": 95.3,
+      "impliedRate": 4.7,
+      "last": "95.3050",
+      "volume": 15736,
+      "openInterest": 78094
+    },
+    {
+      "month": "AUG 27",
+      "settle": 95.285,
+      "impliedRate": 4.715,
+      "last": "95.2850",
+      "volume": 6077,
+      "openInterest": 74524
+    },
+    {
+      "month": "SEP 27",
+      "settle": 95.285,
+      "impliedRate": 4.715,
+      "last": "95.2800",
+      "volume": 1346,
+      "openInterest": 12896
+    },
+    {
+      "month": "OCT 27",
+      "settle": 95.285,
+      "impliedRate": 4.715,
+      "last": "95.2850",
+      "volume": 4747,
+      "openInterest": 28567
+    },
+    {
+      "month": "NOV 27",
+      "settle": 95.31,
+      "impliedRate": 4.69,
+      "last": "95.3100",
+      "volume": 1806,
+      "openInterest": 19072
+    },
+    {
+      "month": "DEC 27",
+      "settle": 95.345,
+      "impliedRate": 4.655,
+      "last": "95.3350",
+      "volume": 1342,
+      "openInterest": 8929
+    },
+    {
+      "month": "JAN 28",
+      "settle": 95.355,
+      "impliedRate": 4.645,
+      "last": "95.3550",
+      "volume": 672,
+      "openInterest": 4931
+    },
+    {
+      "month": "FEB 28",
+      "settle": 95.41,
+      "impliedRate": 4.59,
+      "last": "95.4000A",
+      "volume": 622,
+      "openInterest": 2205
+    },
+    {
+      "month": "MAR 28",
+      "settle": 95.425,
+      "impliedRate": 4.575,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "APR 28",
+      "settle": 95.455,
+      "impliedRate": 4.545,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAY 28",
+      "settle": 95.43,
+      "impliedRate": 4.57,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUN 28",
+      "settle": 95.41,
+      "impliedRate": 4.59,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUL 28",
+      "settle": 95.39,
+      "impliedRate": 4.61,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "AUG 28",
+      "settle": 95.31,
+      "impliedRate": 4.69,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "SEP 28",
+      "settle": 95.31,
+      "impliedRate": 4.69,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "OCT 28",
+      "settle": 95.305,
+      "impliedRate": 4.695,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "NOV 28",
+      "settle": 95.285,
+      "impliedRate": 4.715,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "DEC 28",
+      "settle": 95.265,
+      "impliedRate": 4.735,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JAN 29",
+      "settle": 95.25,
+      "impliedRate": 4.75,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "FEB 29",
+      "settle": 95.235,
+      "impliedRate": 4.765,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAR 29",
+      "settle": 95.22,
+      "impliedRate": 4.78,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "APR 29",
+      "settle": 95.18,
+      "impliedRate": 4.82,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAY 29",
+      "settle": 95.155,
+      "impliedRate": 4.845,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUN 29",
+      "settle": 95.135,
+      "impliedRate": 4.865,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUL 29",
+      "settle": 95.115,
+      "impliedRate": 4.885,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "AUG 29",
+      "settle": 95.035,
+      "impliedRate": 4.965,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "SEP 29",
+      "settle": 95.035,
+      "impliedRate": 4.965,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "OCT 29",
+      "settle": 95.03,
+      "impliedRate": 4.97,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "NOV 29",
+      "settle": 95.01,
+      "impliedRate": 4.99,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "DEC 29",
+      "settle": 95.035,
+      "impliedRate": 4.965,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JAN 30",
+      "settle": 95.02,
+      "impliedRate": 4.98,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "FEB 30",
+      "settle": 95.005,
+      "impliedRate": 4.995,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAR 30",
+      "settle": 94.99,
+      "impliedRate": 5.01,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "APR 30",
+      "settle": 94.95,
+      "impliedRate": 5.05,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAY 30",
+      "settle": 94.925,
+      "impliedRate": 5.075,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUN 30",
+      "settle": 94.905,
+      "impliedRate": 5.095,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUL 30",
+      "settle": 94.885,
+      "impliedRate": 5.115,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "AUG 30",
+      "settle": 94.805,
+      "impliedRate": 5.195,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "SEP 30",
+      "settle": 94.805,
+      "impliedRate": 5.195,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "OCT 30",
+      "settle": 94.8,
+      "impliedRate": 5.2,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "NOV 30",
+      "settle": 94.78,
+      "impliedRate": 5.22,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "DEC 30",
+      "settle": 94.76,
+      "impliedRate": 5.24,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JAN 31",
+      "settle": 94.745,
+      "impliedRate": 5.255,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "FEB 31",
+      "settle": 94.73,
+      "impliedRate": 5.27,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAR 31",
+      "settle": 94.715,
+      "impliedRate": 5.285,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "APR 31",
+      "settle": 94.675,
+      "impliedRate": 5.325,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "MAY 31",
+      "settle": 94.65,
+      "impliedRate": 5.35,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUN 31",
+      "settle": 94.63,
+      "impliedRate": 5.37,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "JUL 31",
+      "settle": 94.61,
+      "impliedRate": 5.39,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "AUG 31",
+      "settle": 94.53,
+      "impliedRate": 5.47,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "SEP 31",
+      "settle": 94.53,
+      "impliedRate": 5.47,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "OCT 31",
+      "settle": 94.525,
+      "impliedRate": 5.475,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    },
+    {
+      "month": "NOV 31",
+      "settle": 94.505,
+      "impliedRate": 5.495,
+      "last": "-",
+      "volume": 0,
+      "openInterest": 0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:30:06.207+08:00",
+  "generatedAt": "2026-12-22T23:30:06.336+08:00",
   "method": {
     "eventDay": "目标利率生效日（FRED DFEDTAR / DFEDTARU 自动探测）",
     "baseline": "事件日前一交易日收盘",
@@ -77,7 +77,7 @@
       "group": "股票",
       "source": "Yahoo ^GSPC",
       "from": "1985-01-02",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "nasdaq",
@@ -87,7 +87,7 @@
       "group": "股票",
       "source": "Yahoo ^IXIC",
       "from": "1985-01-02",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "dxy",
@@ -97,7 +97,7 @@
       "group": "汇率",
       "source": "Yahoo DX-Y.NYB",
       "from": "1985-01-02",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "gold",
@@ -107,7 +107,7 @@
       "group": "商品",
       "source": "Yahoo GC=F",
       "from": "2000-08-30",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "vix",
@@ -117,7 +117,7 @@
       "group": "波动率",
       "source": "Yahoo ^VIX",
       "from": "1990-01-02",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "hyg",
@@ -127,7 +127,7 @@
       "group": "信用",
       "source": "Yahoo HYG",
       "from": "2007-04-11",
-      "to": "2026-12-18"
+      "to": "2026-12-22"
     },
     {
       "key": "dgs10",
@@ -137,7 +137,7 @@
       "group": "利率",
       "source": "FRED DGS10",
       "from": "1985-01-02",
-      "to": "2026-12-16"
+      "to": "2026-12-18"
     },
     {
       "key": "dgs2",
@@ -147,7 +147,7 @@
       "group": "利率",
       "source": "FRED DGS2",
       "from": "1985-01-02",
-      "to": "2026-12-16"
+      "to": "2026-12-18"
     },
     {
       "key": "t10y2y",
@@ -157,7 +157,7 @@
       "group": "利率",
       "source": "FRED T10Y2Y",
       "from": "1985-01-02",
-      "to": "2026-12-17"
+      "to": "2026-12-21"
     },
     {
       "key": "dtb3",
@@ -167,7 +167,7 @@
       "group": "利率",
       "source": "FRED DTB3",
       "from": "1985-01-02",
-      "to": "2026-12-16"
+      "to": "2026-12-18"
     }
   ],
   "totalHikes": 52,
@@ -437,10 +437,10 @@
               "q3": 14
             },
             "3m": {
-              "n": 14,
-              "med": 1,
-              "q1": -31.5,
-              "q3": 52.25
+              "n": 15,
+              "med": -2,
+              "q1": -31,
+              "q3": 42.5
             },
             "6m": {
               "n": 14,
@@ -475,10 +475,10 @@
               "q3": 34
             },
             "3m": {
-              "n": 14,
-              "med": 17.5,
-              "q1": -9.75,
-              "q3": 75
+              "n": 15,
+              "med": 12,
+              "q1": -7.5,
+              "q3": 66
             },
             "6m": {
               "n": 14,
@@ -551,10 +551,10 @@
               "q3": 17.5
             },
             "3m": {
-              "n": 14,
-              "med": 32.5,
-              "q1": 4.5,
-              "q3": 61
+              "n": 15,
+              "med": 30,
+              "q1": 8,
+              "q3": 57
             },
             "6m": {
               "n": 14,
@@ -1425,10 +1425,10 @@
         "id": "B1",
         "key": "hike25",
         "name": "加息 25bp",
-        "probability": 0.86,
+        "probability": 0.83,
         "configProbability": 1,
         "probabilitySource": "market-implied",
-        "analogy": "市场隐含 2027-01-27 会议 P(+25bp) = 86%（由 ZQ 曲线台阶反推，会后隐含中点 4.351、当前 EFFR 4.14）。数据时点 CME 12/17/2026。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
+        "analogy": "市场隐含 2027-01-27 会议 P(+25bp) = 83%（由 ZQ 曲线台阶反推，会后隐含中点 4.352、当前 EFFR 4.14）。数据时点 CME 12/21/2026。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
         "analogyRaw": "市场隐含 {date} 会议 P(+25bp) = {p25}（由 ZQ 曲线台阶反推，会后隐含中点 {mid}、当前 EFFR {effr}）。数据时点 CME {asOf}。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
         "filter": {
           "minBp": 25,
@@ -1729,10 +1729,10 @@
               "q3": 22
             },
             "3m": {
-              "n": 40,
-              "med": 5.5,
-              "q1": -18.5,
-              "q3": 29.75
+              "n": 41,
+              "med": 5,
+              "q1": -18,
+              "q3": 27
             },
             "6m": {
               "n": 40,
@@ -1767,10 +1767,10 @@
               "q3": 27
             },
             "3m": {
-              "n": 40,
-              "med": 26.5,
-              "q1": -0.75,
-              "q3": 49.75
+              "n": 41,
+              "med": 26,
+              "q1": 0,
+              "q3": 49
             },
             "6m": {
               "n": 40,
@@ -1843,10 +1843,10 @@
               "q3": 17
             },
             "3m": {
-              "n": 40,
-              "med": 34,
+              "n": 41,
+              "med": 33,
               "q1": 18,
-              "q3": 49
+              "q3": 48
             },
             "6m": {
               "n": 40,
@@ -1870,7 +1870,7 @@
         "probability": 0,
         "configProbability": 0,
         "probabilitySource": "market-implied",
-        "analogy": "市场零定价：2027-01-27 至 2027-06-16 的【全部】会议隐含步长均 < 50bp（2027-01-27 本身 21bp），没有任何一场被定价为 50bp 或更多。历史参照：1994-08、1994-11、2022 系列属此类",
+        "analogy": "市场零定价：2027-01-27 至 2027-09-15 的【全部】会议隐含步长均 < 50bp（2027-01-27 本身 21bp），没有任何一场被定价为 50bp 或更多。历史参照：1994-08、1994-11、2022 系列属此类",
         "analogyRaw": "市场零定价：{date} 至 {horizon} 的【全部】会议隐含步长均 < 50bp（{date} 本身 {maxNextBp}bp），没有任何一场被定价为 50bp 或更多。历史参照：1994-08、1994-11、2022 系列属此类",
         "filter": {
           "minBp": 50
@@ -2278,10 +2278,10 @@
         "id": "B3",
         "key": "hold",
         "name": "按兵不动",
-        "probability": 0.14,
+        "probability": 0.17000000000000004,
         "configProbability": 0,
         "probabilitySource": "market-implied",
-        "analogy": "剩余 14% 归入此档：2027-01-27 会后隐含中点 4.351 与当前 EFFR 4.14 相差 22.6bp ⇒ 约 0.90 次 25bp。⚠️ 这 14% 不等于「加息周期结束」，只是「这场不加」",
+        "analogy": "剩余 17% 归入此档：2027-01-27 会后隐含中点 4.352 与当前 EFFR 4.14 相差 22.7bp ⇒ 约 0.91 次 25bp。⚠️ 这 17% 不等于「加息周期结束」，只是「这场不加」",
         "analogyRaw": "剩余 {hold} 归入此档：{date} 会后隐含中点 {mid} 与当前 EFFR {effr} 相差 {dbp}bp ⇒ 约 {steps} 次 25bp。⚠️ 这 {hold} 不等于「加息周期结束」，只是「这场不加」",
         "filter": null,
         "n": 0,
@@ -2352,7 +2352,7 @@
     "_phNote": "analogy 里的 {date}/{p25}/{hold}/{mid}/{effr}/{dbp}/{steps}/{maxNextBp}/{asOf}/{horizon} 由 build-scenarios.mjs 用 market-implied.json 填充；不要再手写具体数字（11-07 版写死 77%/4.069，11-11 市场已 100% 而卡片照旧）。",
     "nextMeeting": "2027-01-27",
     "probabilitySource": "market-implied",
-    "marketImpliedP25": 0.86
+    "marketImpliedP25": 0.83
   },
   "axisC": {
     "label": "C · 本轮还需加多少",
@@ -2410,7 +2410,7 @@
         "id": "C1",
         "key": "mild",
         "name": "温和收尾",
-        "probability": 0.6678557507412881,
+        "probability": 0.6446811789352596,
         "configProbability": 0.575,
         "probabilitySource": "market-implied",
         "definition": "自当前 4.00% 起再加 ≤100bp（对应终点 ≤5.00%）",
@@ -2759,7 +2759,7 @@
         "id": "C2",
         "key": "mid",
         "name": "中性路径",
-        "probability": 0.25635807322322457,
+        "probability": 0.27013128593284885,
         "configProbability": 0.3078,
         "probabilitySource": "market-implied",
         "definition": "自当前 4.00% 起再加 100–200bp（对应终点 5.00–6.00%）",
@@ -3194,7 +3194,7 @@
         "id": "C3",
         "key": "aggressive",
         "name": "激进加息",
-        "probability": 0.07578617603548732,
+        "probability": 0.08518753513189159,
         "configProbability": 0.1172,
         "probabilitySource": "market-implied",
         "definition": "自当前 4.00% 起再加 >200bp（对应终点 >6.00%）",
@@ -3639,7 +3639,7 @@
     ],
     "_note": "probability 是【兜底值】：正常由 build-scenarios.mjs 按隐含终点 + σ 正态分摊覆盖。这里同步一份当前值。",
     "probabilitySource": "market-implied",
-    "marketImpliedTerminalBp": 56.6
+    "marketImpliedTerminalBp": 62.9
   },
   "currentReaction": {
     "date": "2026-12-10",
