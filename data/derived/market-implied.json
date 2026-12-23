@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:30:06.169+08:00",
+  "generatedAt": "2026-12-23T23:30:06.236+08:00",
   "source": {
-    "cmeTradeDate": "12/21/2026",
+    "cmeTradeDate": "12/22/2026",
     "oiMin": 2000,
     "effr": 4.14,
     "midNow": 4.125,
@@ -10,8 +10,8 @@
   },
   "method": "ZQ 月均隐含利率 = 政策利率阶梯在该月的日均值；台阶落在决议生效日（决议日+1）；最小二乘求解",
   "fitQuality": {
-    "maxResidBp": 5.11,
-    "meanAbsResidBp": 0.97,
+    "maxResidBp": 5.1,
+    "meanAbsResidBp": 0.99,
     "nObs": 15,
     "nUnknown": 9
   },
@@ -60,9 +60,9 @@
       "decision": "2027-04-28",
       "eff": "2027-04-29",
       "assumed": false,
-      "mid": 4.623,
-      "d": 0.09,
-      "p25": 0.37
+      "mid": 4.628,
+      "d": 0.1,
+      "p25": 0.39
     },
     {
       "decision": "2027-06-16",
@@ -70,7 +70,7 @@
       "assumed": false,
       "mid": 4.726,
       "d": 0.1,
-      "p25": 0.41
+      "p25": 0.39
     },
     {
       "decision": "2027-07-28",
@@ -84,15 +84,15 @@
       "decision": "2027-09-15",
       "eff": "2027-09-16",
       "assumed": true,
-      "mid": 4.754,
-      "d": 0.01,
-      "p25": 0.04
+      "mid": 4.744,
+      "d": 0,
+      "p25": 0
     },
     {
       "decision": "2027-11-03",
       "eff": "2027-11-04",
       "assumed": true,
-      "mid": 4.686,
+      "mid": 4.671,
       "d": -0.07,
       "p25": 0
     }
@@ -103,9 +103,9 @@
     "p25": 0.83
   },
   "terminal": {
-    "mid": 4.754,
-    "decision": "2027-09-15",
-    "upperBasis": 4.879,
-    "addBp": 62.9
+    "mid": 4.745,
+    "decision": "2027-07-28",
+    "upperBasis": 4.87,
+    "addBp": 62
   }
 }
