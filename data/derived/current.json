@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:30:01.353+08:00",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T23:30:02.112+08:00",
+  "date": "2026-12-25",
   "policy": {
     "targetUpper": 4.25,
     "targetLower": 4,
@@ -23,16 +23,16 @@
   "financial": {
     "dgs10": 5.02,
     "dgs2": 4.85,
-    "spread10y2y": 0.17,
+    "spread10y2y": 0.19,
     "real10y": 2.86,
-    "igSpread": 0.97,
-    "hySpread": 3.58,
+    "igSpread": 0.96,
+    "hySpread": 3.55,
     "nfci": -0.438,
     "vix": 15.68
   },
   "liquidity": {
     "reserves": 2995713,
-    "rrp": 1.415,
+    "rrp": 0.85,
     "tga": 849676
   },
   "markets": {

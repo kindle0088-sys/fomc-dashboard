@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:30:05.272+08:00",
+  "generatedAt": "2026-12-25T23:30:06.351+08:00",
   "method": {
     "eventDay": "目标利率生效日（FRED DFEDTAR / DFEDTARU 自动探测）",
     "baseline": "事件日前一交易日收盘",
@@ -157,7 +157,7 @@
       "group": "利率",
       "source": "FRED T10Y2Y",
       "from": "1985-01-02",
-      "to": "2026-12-23"
+      "to": "2026-12-24"
     },
     {
       "key": "dtb3",
@@ -1428,7 +1428,7 @@
         "probability": 0.86,
         "configProbability": 1,
         "probabilitySource": "market-implied",
-        "analogy": "市场隐含 2027-01-27 会议 P(+25bp) = 86%（由 ZQ 曲线台阶反推，会后隐含中点 4.356、当前 EFFR 4.14）。数据时点 CME 12/23/2026。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
+        "analogy": "市场隐含 2027-01-27 会议 P(+25bp) = 86%（由 ZQ 曲线台阶反推，会后隐含中点 4.356、当前 EFFR 4.14）。数据时点 CME 12/24/2026。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
         "analogyRaw": "市场隐含 {date} 会议 P(+25bp) = {p25}（由 ZQ 曲线台阶反推，会后隐含中点 {mid}、当前 EFFR {effr}）。数据时点 CME {asOf}。⚠️ 会前数周该概率会反复，单点读数噪声较大，看趋势不看单日。",
         "filter": {
           "minBp": 25,
